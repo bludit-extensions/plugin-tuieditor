@@ -13,12 +13,15 @@ in `bl-plugins/tuieditor/`.
 
 ## Releasing
 
+The version follows the bundled TOAST UI Editor, `2.5.4`. A change to the plugin alone
+without a new TOAST UI Editor adds a suffix: `2.5.4-1`, `2.5.4-2`.
+
 Bump `version` in `metadata.json`, then push a tag with the same version. The
 release workflow builds `tuieditor.zip` and attaches it:
 
 ```bash
-git tag v2.5.4
-git push origin v2.5.4
+git tag v2.5.4-1
+git push origin v2.5.4-1
 ```
 
 Then open a pull request in [bludit/plugins](https://github.com/bludit/plugins)

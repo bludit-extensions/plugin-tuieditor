@@ -1,9 +1,9 @@
 {
-	"author": "NHN TOAST UI",
+	"author": "Bludit",
 	"email": "",
-	"website": "https://ui.toast.com/tui-editor/",
-	"version": "2.5.4",
-	"releaseDate": "2026-12-07",
+	"website": "https://github.com/bludit-extensions/plugin-tuieditor",
+	"version": "2.5.4-1",
+	"releaseDate": "2026-12-12",
 	"license": "MIT",
 	"compatible": "4.0",
 	"type": "editor",
